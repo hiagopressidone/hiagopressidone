@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <rect width="1280" height="320" fill="#14100a"/>
+  <g fill="none" stroke="#f5b301" stroke-width="5">
+    <polygon points="120,60 165,86 165,138 120,164 75,138 75,86" fill="#f5b301" fill-opacity="0.9"/>
+    <polygon points="200,60 245,86 245,138 200,164 155,138 155,86"/>
+    <polygon points="160,124 205,150 205,202 160,228 115,202 115,150" fill="#f5b301" fill-opacity="0.35"/>
+    <polygon points="280,60 325,86 325,138 280,164 235,138 235,86" fill="#f5b301" fill-opacity="0.55"/>
+    <polygon points="240,124 285,150 285,202 240,228 195,202 195,150"/>
+    <polygon points="120,188 165,214 165,266 120,292 75,266 75,214"/>
+  </g>
+  <text x="400" y="150" font-family="Verdana, Arial, sans-serif" font-size="72" font-weight="bold" fill="#f5b301" letter-spacing="4">HIAGO PRESSIDONE</text>
+  <text x="404" y="205" font-family="Verdana, Arial, sans-serif" font-size="30" fill="#e8e0cf">arquiteto de IA · criador do Sistema Colmeia</text>
+  <text x="404" y="248" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#9a8f76">Marataízes · ES · Brasil — uma empresa de robôs no celular</text>
+</svg>

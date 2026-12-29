@@ -24,26 +24,21 @@ executa.
 
 ## 🚀 Sistemas no ar
 
-[![Fórum Muse](https://img.shields.io/badge/F%C3%93RUM_MUSE-ENTRAR_NO_F%C3%93RUM-FF6B35?style=for-the-badge)](https://forum.sistemacolmeia.online)
-[![Criador de Criativos](https://img.shields.io/badge/CRIADOR_DE_CRIATIVOS-ABRIR_O_APP-0E75B6?style=for-the-badge)](https://criativos.sistemacolmeia.online)
-[![Sistema Colmeia](https://img.shields.io/badge/SISTEMA_COLMEIA-SITE_OFICIAL-2EA44F?style=for-the-badge)](https://sistemacolmeia.online)
+- **[Fórum Muse](https://forum.sistemacolmeia.online)** — comunidade pública sobre o Muse e problemas reais da Meta: abre tópico, comenta, marca a solução.
+- **[Criador de Criativos](https://criativos.sistemacolmeia.online)** — app que monta kits de anúncio de motos e bikes elétricas com foto real e matemática conferida.
+- **[Sistema Colmeia](https://sistemacolmeia.online)** — o site oficial, com os kits e a história do sistema.
 
-- **Fórum Muse** — comunidade pública sobre o Muse e problemas reais da Meta: abre tópico, comenta, marca a solução.
-- **Criador de Criativos** — app que monta kits de anúncio de motos e bikes elétricas com foto real e matemática conferida.
-- **Sistema Colmeia** — o site oficial, com os kits e a história do sistema.
-
-## 📊 Meu GitHub ao vivo
+## 📊 Meu GitHub em números
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hiagopressidone&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub de Hiago Pressidone">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiagopressidone&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" alt="Linguagens mais usadas">
+  <img src="stats.svg" width="495" alt="Estatísticas do GitHub de Hiago Pressidone">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiagopressidone/hiagopressidone/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiagopressidone/hiagopressidone/output/github-contribution-grid-snake.svg">
-  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/hiagopressidone/hiagopressidone/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <img src="langs.svg" width="495" alt="Linguagens mais usadas">
+</p>
+
+_Cards gerados por script próprio a partir da API do GitHub (dados reais, medidos em 2026-12-29) — arquivos deste repositório, sem depender de serviço externo._
 
 ## ⭐ Projetos em destaque
 

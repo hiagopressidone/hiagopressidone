@@ -1,5 +1,7 @@
 ![Hiago Pressidone — arquiteto de IA, criador do Sistema Colmeia](banner.svg)
 
+[![Colmeia Viva — o escritório das abelhinhas-robô, ao vivo](https://raw.githubusercontent.com/sistema-colmeia/colmeia-viva/main/banner-colmeia-viva.svg)](https://sistema-colmeia.github.io/colmeia-viva/)
+
 # Hiago Pressidone
 
 <p align="center">

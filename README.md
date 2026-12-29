@@ -78,3 +78,5 @@ simplificada está no repositório
 página de [provas verificáveis](https://github.com/sistema-colmeia/colmeia/blob/main/PROVAS.md).
 
 Tudo foi construído e é operado **de um celular**, sem PC.
+
+[![Status da Colmeia — imagem que se atualiza sozinha](https://raw.githubusercontent.com/sistema-colmeia/colmeia-viva/main/status.svg)](https://sistema-colmeia.github.io/colmeia-viva/)
